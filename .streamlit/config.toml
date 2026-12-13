@@ -1,0 +1,26 @@
+# Paleta sobria del grupo: azul marino, verde azulado y arena.
+# Streamlit muestra el selector de tema (claro / oscuro) en el menú ⋮.
+
+[server]
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+baseRadius = "0.5rem"
+
+[theme.light]
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F8"
+textColor = "#1E2A36"
+borderColor = "#D9E0E8"
+
+[theme.dark]
+primaryColor = "#7FB3E0"
+backgroundColor = "#0F1720"
+secondaryBackgroundColor = "#18232F"
+textColor = "#E6EDF3"
+borderColor = "#2B3642"
